@@ -1,0 +1,258 @@
+Project: Personal Portfolio Website for a BCA 1st-Year Student
+You are an experienced frontend web developer and UI/UX designer. Your task is to create a modern, visually attractive, responsive personal portfolio website for a 1st-year BCA (Bachelor of Computer Applications) student.
+The website should represent a beginner computer science student who is developing technical skills, participating in academic activities, completing projects, and building achievements throughout their BCA journey.
+1. Technology Requirements
+Use ONLY the following technologies:
+HTML5 for website structure.
+CSS3 for styling and animations.
+Vanilla JavaScript for interactivity.
+Important restrictions:
+Do not use React, Angular, Vue, Bootstrap, Tailwind CSS, or other frameworks.
+Do not use external JavaScript libraries.
+Keep the code beginner-friendly, clean, and well-commented.
+Use separate HTML, CSS, and JavaScript files.
+Make sure the website works by opening index.html in a browser.
+2. Design Theme and Color Combination
+Create a modern, premium-looking portfolio using complementary color combinations.
+Choose a professional complementary color palette:
+Primary palette: Deep Navy + Warm Orange
+Background: #0B132B
+Secondary background: #1C2541
+Primary accent: #FF7A30
+Secondary accent: #F4A261
+Main text: #FFFFFF
+Muted text: #B8C1D1
+Use these colors consistently throughout the website.
+Design requirements:
+Modern and minimal UI.
+Professional typography.
+Attractive spacing and alignment.
+Smooth scrolling.
+Rounded cards and subtle shadows.
+Gradient backgrounds where appropriate.
+Subtle hover effects.
+Smooth CSS transitions.
+Animated section reveals.
+Visually appealing buttons.
+Responsive design for mobile, tablet, and desktop.
+Avoid making the website look like a generic resume template.
+3. Website Sections
+A. Navigation Bar
+Create a responsive navigation bar containing:
+Home
+About
+Skills
+Achievements
+Projects
+Certifications
+Activities
+Contact
+Include:
+Student name or personal logo.
+Smooth scrolling navigation.
+Mobile hamburger menu.
+Highlight the active navigation section.
+B. Hero Section
+Create an attractive landing section introducing the student.
+Include:
+Student name: Muhammed Lahan Kurikkal
+Designation: BCA 1st-Year Student
+College: Jain University Kochi
+A short introduction such as:
+"An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning."
+Add:
+Profile photo placeholder.
+Download Resume button.
+View My Projects button.
+GitHub profile link.
+LinkedIn profile link. 
+Include a subtle animated background or floating programming-related elements.
+C. About Me Section
+Provide space to describe:
+Educational background.
+Why the student chose BCA.
+Interest in computer science.
+Programming interests.
+Learning goals.
+Career aspirations.
+Make the content suitable for a first-year student rather than an experienced software developer.
+D. Technical Skills Section
+Display skills using attractive cards or progress indicators.
+Include beginner-level and developing skills:
+Programming Languages
+C
+Python
+Java
+JavaScript
+Web Development
+HTML
+CSS
+JavaScript
+Computer Science Fundamentals
+Data Structures and Algorithms
+Object-Oriented Programming
+Database Management Systems
+Computer Networks
+Operating Systems
+Tools and Platforms
+Git and GitHub
+VS Code
+MySQL
+Linux basics
+Do not assume the student knows all these technologies. Make the skills editable and allow the student to remove technologies they have not learned.
+E. Achievements Section (MOST IMPORTANT)
+Give this section special visual importance.
+The portfolio should primarily highlight achievements that a BCA student can realistically accomplish during their academic journey.
+Organize achievements into the following categories:
+1. Academic Achievements
+Academic excellence.
+Subject toppers.
+Good semester results.
+Academic awards.
+Department-level recognition.
+2. Programming Achievements
+Solved coding problems on HackerRank.
+Completed beginner programming challenges.
+Participated in coding competitions.
+Built programming-based applications.
+Completed algorithm challenges.
+3. Project Achievements
+Developed a personal portfolio website.
+Created a calculator using JavaScript.
+Built a student management system.
+Developed a Python-based mini project.
+Created a database-driven application.
+4. Technical Event Achievements
+Participated in hackathons.
+Attended technical workshops.
+Participated in coding events.
+Presented technical projects.
+Participated in paper presentations.
+5. Learning Achievements
+Completed online programming courses.
+Earned technical certifications.
+Completed NPTEL or other recognized courses.
+Learned a new programming language.
+Completed online learning challenges.
+6. Leadership and Community Achievements
+Volunteered in college technical events.
+Organized workshops.
+Participated in coding clubs.
+Conducted peer-learning sessions.
+Contributed to student communities.
+For each achievement, display:
+Achievement title.
+Short description.
+Date or academic year.
+Category.
+Certificate or proof image placeholder.
+Relevant external link, if available.
+IMPORTANT:
+Do not generate fake achievements, awards, certifications, or competition results. Use clearly labeled sample placeholders that the student can replace with genuine achievements.
+F. Projects Section
+Create an attractive project showcase using project cards.
+Include sample project ideas suitable for BCA first-year students:
+Personal Portfolio Website – HTML, CSS, JavaScript.
+Simple Calculator – HTML, CSS, JavaScript.
+Student Record Management System – Python.
+To-Do List Application – JavaScript.
+Library Management System – Python and MySQL.
+Number Guessing Game – Python.
+Tic-Tac-Toe Game – HTML, CSS, JavaScript.
+Each project card should include:
+Project title.
+Project description.
+Technologies used.
+Project image or preview placeholder.
+GitHub repository button.
+Live Demo button.
+Make project cards interactive with hover animations.
+G. Certifications Section
+Display certificates in a visually appealing grid.
+Include placeholders for:
+Programming certificates.
+Python certifications.
+Web development certifications.
+Database certifications.
+Technical workshop certificates.
+Online course completion certificates.
+Each certificate should have:
+Certificate title.
+Issuing organization.
+Completion date.
+View Certificate button.
+H. Workshops and Extracurricular Activities
+Show participation in:
+College workshops.
+Technical seminars.
+Coding bootcamps.
+Hackathons.
+Department activities.
+Tech fests.
+Volunteering.
+Peer-learning sessions.
+Use a timeline-based layout to display participation history.
+I. Education Section
+Display educational details in a timeline.
+Include:
+Current degree: Bachelor of Computer Applications (BCA).
+Current year: First Year.
+College name.
+University.
+Expected graduation year.
+Previous academic qualification.
+J. Contact Section
+Create a contact section with:
+Email address.
+LinkedIn profile : www.linkedin.com/in/muhammedlahan
+
+
+GitHub profile. : https://github.com/lehn787
+Location (optional).
+Contact form with name, email, subject, and message fields.
+Add basic JavaScript form validation. Do not pretend to send messages to a server without backend integration.
+4. Additional JavaScript Features
+Implement the following using vanilla JavaScript:
+Responsive hamburger navigation.
+Smooth scrolling.
+Scroll-based reveal animations.
+Active navigation highlighting.
+Typing animation in the hero section.
+Dark/light mode toggle.
+Back-to-top button.
+Interactive project cards.
+Certificate preview interaction.
+Contact form validation.
+Keep the JavaScript simple enough for a BCA first-year student to understand.
+5. Folder Structure
+Create exactly three main source files:
+index.html
+style.css
+script.js
+Keep these files completely separate.
+
+6. Code Quality Requirements
+Write semantic HTML5.
+Use reusable CSS classes.
+Follow consistent naming conventions.
+Add meaningful comments.
+Avoid unnecessary complexity.
+Ensure all navigation links work.
+Ensure all buttons have meaningful actions.
+Use appropriate image placeholders.
+Add alt attributes to images.
+Ensure sufficient color contrast.
+Make the website responsive.
+7. Final Output
+Generate the complete website code.
+Provide:
+Complete index.html.
+Complete css/style.css.
+Complete js/script.js.
+Instructions for creating the folder structure.
+Instructions for running the website.
+Instructions explaining how to customize personal information, achievements, projects, and certificates.
+The final website should look like a professional portfolio belonging to an ambitious BCA first-year student who is actively learning, building projects, participating in technical activities, and developing a strong foundation in computer science.
+Overall Design Goal: Create a portfolio that communicates potential, practical skills, genuine achievements, curiosity, and continuous learning rather than pretending the student is already an experienced software engineer.
+
+

@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Muhammed Lahan Kurikkal, a 1st-Year BCA student at Jain University Kochi exploring programming, automation workflows, and computer science fundamentals."
+  />
+  <title>Muhammed Lahan Kurikkal | BCA 1st-Year Portfolio</title>
+
+  <!-- Inline SVG Favicon (Prevents /favicon.ico 404) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230c0c0d'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff730f'/%3E%3C/svg%3E"
+  />
+
+  <!-- Reference Typography: Archivo (variable condensed/normal) + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62.5..125,400..800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Desktop Ring Cursor & Floating Hover Preview Layer -->
+  <div class="ghost" id="ghostCursor" aria-hidden="true"></div>
+  <div class="preview-layer" id="previewLayer" aria-hidden="true">
+    <div class="preview-card" id="previewCard">
+      <img id="previewCardImg" src="" alt="" />
+      <span class="preview-caption" id="previewCaption"></span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       A. ARCHITECTURAL TOP NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Muhammed Lahan Kurikkal Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">Muhammed Lahan</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#activities" class="nav-link">Activities</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle Ink and Paper theme"
+          title="Switch Ink / Paper Mode"
+        >
+          <span class="theme-code" aria-hidden="true">INK/PAPER</span>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         B. HERO SECTION (Interactive 3D Dot-Cloud Canvas + Split HUD)
+         ========================================================= -->
+    <section class="hero section" id="home" data-stop-label="Intro" data-stop-num="00">
+      <!-- Pure Vanilla JS 3D Wireframe & Point-Cloud Pedestal Canvas -->
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-hud">
+        <!-- Left HUD Column -->
+        <div class="hero-left reveal">
+          <div class="mono-meta">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="scramble-text" data-scramble="BCA 1ST-YEAR • JAIN UNIVERSITY KOCHI">
+              BCA 1ST-YEAR &bull; JAIN UNIVERSITY KOCHI
+            </span>
+          </div>
+
+          <h1 class="display-title hero-title" data-rise>
+            Muhammed Lahan Kurikkal
+          </h1>
+
+          <p class="hero-lead">
+            An enthusiastic BCA student passionate about programming, automation workflows,
+            problem-solving, and building practical digital solutions.
+          </p>
+
+          <p class="hero-note">
+            Currently exploring computer science fundamentals and shipping real-world workflow
+            projects—one concept at a time.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="pill-cta">
+              <span>View Projects</span>
+              <span class="nudge-arrow" aria-hidden="true">&darr;</span>
+            </a>
+
+            <button type="button" class="pill-ghost" id="downloadResumeBtn">
+              <span>Resume</span>
+              <span class="mono-tag">PDF/TXT</span>
+            </button>
+          </div>
+
+          <div class="hero-links-mono">
+            <a
+              href="https://github.com/lehn787"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mono-link"
+            >
+              GitHub &nearr;
+            </a>
+            <a
+              href="https://www.linkedin.com/in/muhammedlahan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mono-link"
+            >
+              LinkedIn &nearr;
+            </a>
+            <span class="drag-hint">Drag canvas to orbit &bull; Scroll to explore</span>
+          </div>
+        </div>
+
+        <!-- Right HUD Column -->
+        <div class="hero-right reveal">
+          <div class="profile-stage stage-box">
+            <img
+              class="profile-img"
+              src="images/profile.jpg"
+              alt="Muhammed Lahan Kurikkal, BCA 1st-Year Student at Jain University Kochi"
+            />
+            <div class="stage-corner">01 // KOCHI, IN</div>
+          </div>
+
+          <div class="typing-panel">
+            <span class="mono-label">Current Focus</span>
+            <p class="hero-typing-line">
+              &gt; <span id="typingText" class="typing-text"></span><span class="cursor" aria-hidden="true">_</span>
+            </p>
+          </div>
+
+          <a href="#about" class="next-stop-link">Next: About &darr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. ABOUT ME SECTION (Paper Polarity Split Layout)
+         ========================================================= -->
+    <section class="section section-paper" id="about" data-stop-label="About" data-stop-num="01">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-eyebrow scramble-text" data-scramble="01 // ABOUT ME">01 // ABOUT ME</span>
+          <h2 class="display-title section-title" data-rise>About Me</h2>
+          <p class="section-lead">
+            Building a strong foundation in computer applications—one concept, workflow, and project at a time.
+          </p>
+        </div>
+
+        <div class="editorial-split">
+          <article class="editorial-left reveal">
+            <span class="mono-label">Background &amp; Mindset</span>
+            <h3 class="editorial-subheading">My Journey into Computer Applications</h3>
+            <p class="editorial-copy">
+              I am <strong>Muhammed Lahan Kurikkal</strong>, currently pursuing my 1st Year in
+              <strong>Bachelor of Computer Applications (BCA)</strong> at <strong>Jain University Kochi</strong>.
+              Having completed my higher secondary education, I chose BCA for a structured, practical path
+              into software development, problem-solving, and modern computing.
+            </p>
+            <p class="editorial-copy muted">
+              Right now, my focus is mastering core fundamentals—understanding how code and data flow,
+              writing clean beginner programs, building responsive web pages, and automating repetitive
+              real-world tasks.
+            </p>
+
+            <div class="facts-mini">
+              <div class="fact-cell">
+                <span class="mono-label">Current Focus</span>
+                <strong>Programming &amp; Automation</strong>
+              </div>
+              <div class="fact-cell">
+                <span class="mono-label">Mindset</span>
+                <strong>Learning by Building</strong>
+              </div>
+            </div>
+          </article>
+
+          <div class="editorial-right">
+            <article class="hairline-row reveal">
+              <span class="row-index">01</span>
+              <div>
+                <h3>Why I Chose BCA</h3>
+                <p>
+                  BCA blends programming, databases, networking, and real-world software concepts—turning
+                  curiosity about technology into practical engineering habits.
+                </p>
+              </div>
+            </article>
+
+            <article class="hairline-row reveal">
+              <span class="row-index">02</span>
+              <div>
+                <h3>Programming &amp; CS Interests</h3>
+                <p>
+                  Interested in structured programming with C and Python, interactive web foundations
+                  with HTML, CSS, and JavaScript, plus webhooks, APIs, and workflow automation.
+                </p>
+              </div>
+            </article>
+
+            <article class="hairline-row reveal">
+              <span class="row-index">03</span>
+              <div>
+                <h3>Learning Goals &amp; Aspirations</h3>
+                <p>
+                  Build real problem-solving projects each semester, participate in campus tech events,
+                  explore AI-assisted workflows, and grow into a dependable developer.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. TECHNICAL SKILLS SECTION (Editable Skill Tracker)
+         ========================================================= -->
+    <section class="section" id="skills" data-stop-label="Skills" data-stop-num="02">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-eyebrow scramble-text" data-scramble="02 // TECHNICAL STACK">02 // TECHNICAL STACK</span>
+          <h2 class="display-title section-title" data-rise>Technical Skills</h2>
+          <p class="section-lead">
+            Technologies I am actively learning and practicing. Use <strong>Customize Skills</strong> to
+            remove topics you haven't learned yet or add new ones as you progress.
+          </p>
+        </div>
+
+        <div class="skills-toolbar reveal">
+          <div class="skills-toolbar-info">
+            <span class="inline-tag">EDITABLE TRACKER</span>
+            <span class="muted-small">Changes persist locally in your browser.</span>
+          </div>
+          <div class="skills-toolbar-actions">
+            <button type="button" class="btn-arch btn-sm" id="toggleEditSkillsBtn">
+              Customize Skills
+            </button>
+            <button type="button" class="btn-arch btn-ghost btn-sm hidden" id="resetSkillsBtn">
+              Reset Defaults
+            </button>
+          </div>
+        </div>
+
+        <form class="add-skill-form arch-panel hidden" id="addSkillForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="skillCategorySelect">Category</label>
+              <select id="skillCategorySelect">
+                <option value="languages">Programming Languages</option>
+                <option value="web">Web Development</option>
+                <option value="fundamentals">Computer Science Fundamentals</option>
+                <option value="tools">Tools and Platforms</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="newSkillName">Skill Name</label>
+              <input type="text" id="newSkillName" placeholder="e.g., Make.com / Webhooks" maxlength="40" />
+            </div>
+            <div class="form-group">
+              <label for="newSkillLevel">Progress (%)</label>
+              <input type="number" id="newSkillLevel" min="10" max="100" value="45" />
+            </div>
+            <div class="form-group form-group-btn">
+              <button type="submit" class="pill-cta pill-sm">Add Skill</button>
+            </div>
+          </div>
+          <p class="form-feedback" id="addSkillFeedback" aria-live="polite"></p>
+        </form>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. ACHIEVEMENTS SECTION (MOST IMPORTANT — Paper Contrast)
+         ========================================================= -->
+    <section class="section section-paper" id="achievements" data-stop-label="Achievements" data-stop-num="03">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-eyebrow scramble-text" data-scramble="03 // MILESTONES & PROOF">03 // MILESTONES &amp; PROOF</span>
+          <h2 class="display-title section-title" data-rise>Achievements</h2>
+          <p class="section-lead">
+            Tracking real project milestones alongside clearly labeled academic, coding, event,
+            learning, and community placeholders throughout my BCA journey.
+          </p>
+        </div>
+
+        <div class="placeholder-notice reveal" role="note">
+          <span class="inline-tag accent">SAMPLE PLACEHOLDERS</span>
+          <p>
+            The <strong>Automated Gym Reception Data Workflow</strong> card reflects your real build.
+            The remaining 5 category cards are clearly labeled <strong>sample placeholders</strong> ready
+            to be replaced with your verified certificates, dates, and links.
+          </p>
+        </div>
+
+        <div class="achievement-stats reveal" aria-label="Achievement Categories Overview">
+          <div class="stat-cell">
+            <strong>06</strong>
+            <span>Milestone Categories</span>
+          </div>
+          <div class="stat-cell">
+            <strong>1ST YR</strong>
+            <span>Current BCA Stage</span>
+          </div>
+          <div class="stat-cell">
+            <strong>DRAWER</strong>
+            <span>Interactive Proof Sheet</span>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter achievements by category">
+          <button type="button" class="filter-btn active" data-achievement-filter="all">All Categories</button>
+          <button type="button" class="filter-btn" data-achievement-filter="Academic">Academic</button>
+          <button type="button" class="filter-btn" data-achievement-filter="Programming">Programming</button>
+          <button type="button" class="filter-btn" data-achievement-filter="Projects">Projects</button>
+          <button type="button" class="filter-btn" data-achievement-filter="Technical Events">Technical Events</button>
+          <button type="button" class="filter-btn" data-achievement-filter="Learning">Learning</button>
+          <button type="button" class="filter-btn" data-achievement-filter="Leadership &amp; Community">Leadership &amp; Community</button>
+        </div>
+
+        <div class="achievements-grid" id="achievementsGrid">
+          <!-- 1. Academic Achievements -->
+          <article class="arch-card achievement-card reveal" data-category="Academic">
+            <div class="achievement-media stage-reveal">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230c0c0d'/%3E%3Crect x='18' y='18' width='364' height='164' rx='6' fill='none' stroke='%23ff730f' stroke-dasharray='6 4' stroke-width='2'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23ece9e3' font-family='sans-serif' font-size='16' font-weight='bold'%3EAcademic Proof Placeholder%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23ece9e3' opacity='0.65' font-family='monospace' font-size='12'%3EReplace with marksheet or award scan%3C/text%3E%3C/svg%3E"
+                alt="Placeholder proof image for Academic Achievement"
+              />
+              <span class="chip-top-left">Academic</span>
+              <span class="chip-top-right">Sample Placeholder</span>
+            </div>
+            <div class="achievement-body">
+              <span class="mono-date">2026–2027 (SAMPLE)</span>
+              <h3>Semester Academic Excellence / Subject Topper</h3>
+              <p>
+                Placeholder for strong semester SGPA/CGPA, top marks in Programming or Mathematics,
+                or department-level academic recognition at Jain University Kochi.
+              </p>
+              <div class="achievement-actions">
+                <button
+                  type="button"
+                  class="case-trigger preview-proof-btn"
+                  data-title="[Sample] Semester Academic Excellence"
+                  data-org="Academic Achievements • Jain University Kochi"
+                  data-date="2026–2027 (Placeholder)"
+                  data-stack="BCA Core Subjects • Academic Performance"
+                  data-desc="Replace this placeholder with your semester grade card summary, subject topper recognition, or academic award certificate."
+                >
+                  <span class="trigger-text">View Proof</span>
+                  <span class="inline-tag">proof</span>
+                </button>
+                <a href="#contact" class="mono-link">Add Link</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Programming Achievements -->
+          <article class="arch-card achievement-card reveal" data-category="Programming">
+            <div class="achievement-media stage-reveal">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230c0c0d'/%3E%3Crect x='18' y='18' width='364' height='164' rx='6' fill='none' stroke='%23ece9e3' stroke-opacity='0.45' stroke-dasharray='6 4' stroke-width='2'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23ece9e3' font-family='sans-serif' font-size='16' font-weight='bold'%3EProgramming Proof Placeholder%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23ece9e3' opacity='0.65' font-family='monospace' font-size='12'%3EHackerRank badge or contest screenshot%3C/text%3E%3C/svg%3E"
+                alt="Placeholder proof image for Programming Achievement"
+              />
+              <span class="chip-top-left">Programming</span>
+              <span class="chip-top-right">Sample Placeholder</span>
+            </div>
+            <div class="achievement-body">
+              <span class="mono-date">2026 (SAMPLE)</span>
+              <h3>Problem Solving &amp; Coding Practice Milestone</h3>
+              <p>
+                Placeholder for solving beginner C, Python, or algorithm challenges on HackerRank,
+                participating in college coding contests, or completing logic-building sprints.
+              </p>
+              <div class="achievement-actions">
+                <button
+                  type="button"
+                  class="case-trigger preview-proof-btn"
+                  data-title="[Sample] Coding Practice &amp; Challenge Milestone"
+                  data-org="Programming Achievements • Coding Platforms"
+                  data-date="2026 (Placeholder)"
+                  data-stack="C, Python, Problem Solving"
+                  data-desc="Replace with your HackerRank star badge screenshot, problem count, or inter-college coding competition participation proof."
+                >
+                  <span class="trigger-text">View Proof</span>
+                  <span class="inline-tag">proof</span>
+                </button>
+                <a href="https://github.com/lehn787" target="_blank" rel="noopener noreferrer" class="mono-link">GitHub &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Project Achievements (Real Build from LinkedIn) -->
+          <article class="arch-card achievement-card achievement-verified reveal" data-category="Projects">
+            <div class="achievement-media stage-reveal">
+              <img
+                src="images/gym-automation-workflow.jpg"
+                alt="Make.com workflow connecting Tally, Google Sheets Search Rows, Tools Set variable, and Google Sheets Add a Row"
+              />
+              <span class="chip-top-left">Projects</span>
+              <span class="chip-top-right chip-accent">Real Build</span>
+            </div>
+            <div class="achievement-body">
+              <span class="mono-date">2026 &bull; REAL PROJECT</span>
+              <h3>Automated Gym Reception Data Workflow</h3>
+              <p>
+                Built an end-to-end automation replacing gym reception paperwork with a QR-accessible
+                Tally form routed through Make.com to Google Sheets, practicing webhooks, APIs, and JSON parsing.
+              </p>
+              <div class="achievement-actions">
+                <button
+                  type="button"
+                  class="case-trigger preview-proof-btn"
+                  data-preview-img="images/gym-automation-workflow.jpg"
+                  data-preview-caption="Make.com Scenario: Tally → Google Sheets → Tools → Add Row"
+                  data-title="Automated Gym Reception Data Workflow"
+                  data-org="Project Achievement • Make.com, Tally &amp; Google Sheets"
+                  data-date="2026"
+                  data-stack="Make.com, Tally Forms, Google Sheets, Webhooks, APIs, JSON"
+                  data-img="images/gym-automation-workflow.jpg"
+                  data-img-alt="Make.com scenario diagram for gym reception automation"
+                  data-desc="Built to solve manual paperwork at a gym reception: members scan a QR code to fill a Tally form, and Make.com processes and stores structured member data in Google Sheets using webhooks, APIs, and JSON formatting."
+                >
+                  <span class="trigger-text">View Case</span>
+                  <span class="inline-tag">case</span>
+                </button>
+                <a href="https://www.linkedin.com/in/muhammedlahan" target="_blank" rel="noopener noreferrer" class="mono-link">LinkedIn &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Technical Event Achievements -->
+          <article class="arch-card achievement-card reveal" data-category="Technical Events">
+            <div class="achievement-media stage-reveal">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230c0c0d'/%3E%3Crect x='18' y='18' width='364' height='164' rx='6' fill='none' stroke='%23ece9e3' stroke-opacity='0.45' stroke-dasharray='6 4' stroke-width='2'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23ece9e3' font-family='sans-serif' font-size='16' font-weight='bold'%3ETech Event Proof Placeholder%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23ece9e3' opacity='0.65' font-family='monospace' font-size='12'%3EHackathon or workshop certificate%3C/text%3E%3C/svg%3E"
+                alt="Placeholder proof image for Technical Event Achievement"
+              />
+              <span class="chip-top-left">Technical Events</span>
+              <span class="chip-top-right">Sample Placeholder</span>
+            </div>
+            <div class="achievement-body">
+              <span class="mono-date">2026–2027 (SAMPLE)</span>
+              <h3>Hackathon, Workshop &amp; Project Presentation</h3>
+              <p>
+                Placeholder for participating in campus hackathons, technical workshops, coding events,
+                or presenting a mini-project / paper at a college tech fest.
+              </p>
+              <div class="achievement-actions">
+                <button
+                  type="button"
+                  class="case-trigger preview-proof-btn"
+                  data-title="[Sample] Technical Event Participation"
+                  data-org="Technical Event Achievements • College / Tech Fest"
+                  data-date="2026–2027 (Placeholder)"
+                  data-stack="Hackathon • Workshop • Presentation"
+                  data-desc="Replace with your hackathon badge, technical workshop certificate, or paper presentation participation proof."
+                >
+                  <span class="trigger-text">View Proof</span>
+                  <span class="inline-tag">proof</span>
+                </button>
+                <a href="#activities" class="mono-link">Activities</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Learning Achievements -->
+          <article class="arch-card achievement-card reveal" data-category="Learning">
+            <div class="achievement-media stage-reveal">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230c0c0d'/%3E%3Crect x='18' y='18' width='364' height='164' rx='6' fill='none' stroke='%23ff730f' stroke-dasharray='6 4' stroke-width='2'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23ece9e3' font-family='sans-serif' font-size='16' font-weight='bold'%3ELearning Proof Placeholder%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23ece9e3' opacity='0.65' font-family='monospace' font-size='12'%3ENPTEL or online course credential%3C/text%3E%3C/svg%3E"
+                alt="Placeholder proof image for Learning Achievement"
+              />
+              <span class="chip-top-left">Learning</span>
+              <span class="chip-top-right">Sample Placeholder</span>
+            </div>
+            <div class="achievement-body">
+              <span class="mono-date">2026–2027 (SAMPLE)</span>
+              <h3>NPTEL &amp; Online Programming Course Completion</h3>
+              <p>
+                Placeholder for completing foundational online programming courses, NPTEL modules,
+                learning a new programming language, or finishing structured coding streaks.
+              </p>
+              <div class="achievement-actions">
+                <button
+                  type="button"
+                  class="case-trigger preview-proof-btn"
+                  data-title="[Sample] Online Course &amp; NPTEL Milestone"
+                  data-org="Learning Achievements • NPTEL / Online Platforms"
+                  data-date="2026–2027 (Placeholder)"
+                  data-stack="MOOC • NPTEL • Self-Study"
+                  data-desc="Replace with your verified NPTEL certificate, online course completion badge, or learning challenge proof."
+                >
+                  <span class="trigger-text">View Proof</span>
+                  <span class="inline-tag">proof</span>
+                </button>
+                <a href="#certifications" class="mono-link">Certs</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Leadership and Community Achievements -->
+          <article class="arch-card achievement-card reveal" data-category="Leadership &amp; Community">
+            <div class="achievement-media stage-reveal">
+              <img
+                src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%230c0c0d'/%3E%3Crect x='18' y='18' width='364' height='164' rx='6' fill='none' stroke='%23ece9e3' stroke-opacity='0.45' stroke-dasharray='6 4' stroke-width='2'/%3E%3Ctext x='200' y='92' text-anchor='middle' fill='%23ece9e3' font-family='sans-serif' font-size='16' font-weight='bold'%3ECommunity Proof Placeholder%3C/text%3E%3Ctext x='200' y='118' text-anchor='middle' fill='%23ece9e3' opacity='0.65' font-family='monospace' font-size='12'%3EVolunteer letter or club badge%3C/text%3E%3C/svg%3E"
+                alt="Placeholder proof image for Leadership and Community Achievement"
+              />
+              <span class="chip-top-left">Leadership &amp; Community</span>
+              <span class="chip-top-right">Sample Placeholder</span>
+            </div>
+            <div class="achievement-body">
+              <span class="mono-date">2026–2027 (SAMPLE)</span>
+              <h3>Tech Event Volunteering &amp; Peer-Learning</h3>
+              <p>
+                Placeholder for volunteering in department technical events, assisting with workshops,
+                joining coding clubs, and participating in student peer-learning groups.
+              </p>
+              <div class="achievement-actions">
+                <button
+                  type="button"
+                  class="case-trigger preview-proof-btn"
+                  data-title="[Sample] Student Community &amp; Volunteering"
+                  data-org="Leadership &amp; Community • Department Clubs"
+                  data-date="2026–2027 (Placeholder)"
+                  data-stack="Volunteering • Coding Club • Peer Learning"
+                  data-desc="Replace with your volunteer appreciation letter, coding club coordinator role, or peer-learning session notes."
+                >
+                  <span class="trigger-text">View Proof</span>
+                  <span class="inline-tag">proof</span>
+                </button>
+                <a href="#activities" class="mono-link">Timeline</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. PROJECTS SECTION (Real-World Build on Dotted Stage)
+         ========================================================= -->
+    <section class="section" id="projects" data-stop-label="Projects" data-stop-num="04">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-eyebrow scramble-text" data-scramble="04 // SELECTED CASE">04 // SELECTED CASE</span>
+          <h2 class="display-title section-title" data-rise>Projects</h2>
+          <p class="section-lead">
+            Solving practical everyday bottlenecks through automation, webhooks, APIs, and structured data workflows.
+          </p>
+        </div>
+
+        <div class="projects-grid single-project" id="projectsGrid">
+          <article class="arch-card project-featured reveal" data-tech="automation">
+            <div class="project-stage stage-reveal">
+              <img
+                src="images/gym-automation-workflow.jpg"
+                alt="Make.com workflow showing Tally Watch New Responses, Google Sheets Search Rows, Tools Set variable, and Google Sheets Add a Row"
+              />
+              <span class="chip-top-right chip-accent">Automation Workflow</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-row">
+                <span class="inline-tag accent">REAL PROJECT</span>
+                <span class="mono-small">Make.com &bull; Tally &bull; Google Sheets</span>
+              </div>
+
+              <h3>Gym Reception Automation Workflow</h3>
+
+              <p>
+                Noticed reception staff at a gym collecting member information manually on paper.
+                Built a QR-accessible Tally form so members can scan and submit details digitally,
+                flowing automatically through Make.com into Google Sheets as structured records.
+              </p>
+
+              <p class="project-takeaway">
+                <strong>Key Takeaway:</strong> Explored webhooks, APIs, JSON parsing, and data formatting
+                between steps (Tally &rarr; Search Rows &rarr; Set Variable &rarr; Add Row)—discovering that
+                automation is about understanding how data moves between tools.
+              </p>
+
+              <div class="tech-stack">
+                <span class="tech-badge">Make.com</span>
+                <span class="tech-badge">Tally Forms</span>
+                <span class="tech-badge">Google Sheets</span>
+                <span class="tech-badge">Webhooks</span>
+                <span class="tech-badge">APIs</span>
+                <span class="tech-badge">JSON Parsing</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://www.linkedin.com/in/muhammedlahan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-arch btn-sm"
+                >
+                  View on LinkedIn &nearr;
+                </a>
+                <button
+                  type="button"
+                  class="pill-cta pill-sm project-demo-btn"
+                  data-preview-img="images/gym-automation-workflow.jpg"
+                  data-preview-caption="Gym Reception Automation • Make.com"
+                  data-project-title="Gym Reception Automation Workflow"
+                  data-project-stack="Make.com, Tally Forms, Google Sheets, Webhooks, APIs, JSON"
+                  data-project-role="Workflow Builder &amp; Problem Solver"
+                  data-project-year="2026"
+                  data-project-img="images/gym-automation-workflow.jpg"
+                  data-project-img-alt="Make.com workflow diagram: Tally Watch New Responses -> Google Sheets Search Rows -> Tools Set variable -> Google Sheets Add a Row"
+                  data-project-details="Workflow Pipeline: (1) Tally: Watch New Responses triggered via QR code form at reception -> (2) Google Sheets: Search Rows to check existing records -> (3) Tools: Set variable for formatting data -> (4) Google Sheets: Add a Row to store clean, structured member records. Next goal: expanding into AI-powered automation workflows."
+                >
+                  <span>Open Case Sheet</span>
+                  <span class="inline-tag dark">case</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         G. CERTIFICATIONS SECTION (Paper Polarity Grid)
+         ========================================================= -->
+    <section class="section section-paper" id="certifications" data-stop-label="Certs" data-stop-num="05">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-eyebrow scramble-text" data-scramble="05 // CREDENTIALS">05 // CREDENTIALS</span>
+          <h2 class="display-title section-title" data-rise>Certifications</h2>
+          <p class="section-lead">
+            Sample certificate placeholders ready to showcase completed programming, web, database,
+            and workshop credentials. Click any item to slide open its preview sheet.
+          </p>
+        </div>
+
+        <div class="certifications-grid">
+          <article class="arch-card cert-card reveal">
+            <div class="cert-header">
+              <span class="inline-tag">SAMPLE</span>
+              <span class="mono-small">PROGRAMMING</span>
+            </div>
+            <h3>Foundations of C Programming</h3>
+            <p class="cert-org">Issuing Organization: [e.g., NPTEL / Coursera / College]</p>
+            <p class="cert-date">Completion Date: [Month Year Placeholder]</p>
+            <button
+              type="button"
+              class="case-trigger view-cert-btn"
+              data-title="[Sample] Foundations of C Programming"
+              data-org="Issuing Organization Placeholder (e.g., NPTEL / Coursera)"
+              data-date="Completion Date Placeholder"
+              data-stack="C Language • Structured Programming"
+              data-desc="Replace this placeholder with your genuine C programming certificate details and scan."
+            >
+              <span class="trigger-text">View Certificate</span>
+              <span class="inline-tag">cert</span>
+            </button>
+          </article>
+
+          <article class="arch-card cert-card reveal">
+            <div class="cert-header">
+              <span class="inline-tag">SAMPLE</span>
+              <span class="mono-small">PYTHON</span>
+            </div>
+            <h3>Python for Beginners Certification</h3>
+            <p class="cert-org">Issuing Organization: [e.g., Cisco / Udemy / HackerRank]</p>
+            <p class="cert-date">Completion Date: [Month Year Placeholder]</p>
+            <button
+              type="button"
+              class="case-trigger view-cert-btn"
+              data-title="[Sample] Python for Beginners Certification"
+              data-org="Issuing Organization Placeholder (e.g., HackerRank / Coursera)"
+              data-date="Completion Date Placeholder"
+              data-stack="Python 3 • Core Syntax"
+              data-desc="Replace with your verified Python course or skill assessment certificate."
+            >
+              <span class="trigger-text">View Certificate</span>
+              <span class="inline-tag">cert</span>
+            </button>
+          </article>
+
+          <article class="arch-card cert-card reveal">
+            <div class="cert-header">
+              <span class="inline-tag">SAMPLE</span>
+              <span class="mono-small">WEB DEV</span>
+            </div>
+            <h3>Responsive Web Design (HTML &amp; CSS)</h3>
+            <p class="cert-org">Issuing Organization: [e.g., freeCodeCamp / Great Learning]</p>
+            <p class="cert-date">Completion Date: [Month Year Placeholder]</p>
+            <button
+              type="button"
+              class="case-trigger view-cert-btn"
+              data-title="[Sample] Responsive Web Design (HTML &amp; CSS)"
+              data-org="Issuing Organization Placeholder (e.g., freeCodeCamp)"
+              data-date="Completion Date Placeholder"
+              data-stack="HTML5 • CSS3 • Responsive Layout"
+              data-desc="Replace with your HTML/CSS/JavaScript web development certification link and image."
+            >
+              <span class="trigger-text">View Certificate</span>
+              <span class="inline-tag">cert</span>
+            </button>
+          </article>
+
+          <article class="arch-card cert-card reveal">
+            <div class="cert-header">
+              <span class="inline-tag">SAMPLE</span>
+              <span class="mono-small">DATABASE</span>
+            </div>
+            <h3>Introduction to SQL &amp; Databases</h3>
+            <p class="cert-org">Issuing Organization: [e.g., Oracle Academy / IBM / SoloLearn]</p>
+            <p class="cert-date">Completion Date: [Month Year Placeholder]</p>
+            <button
+              type="button"
+              class="case-trigger view-cert-btn"
+              data-title="[Sample] Introduction to SQL &amp; Databases"
+              data-org="Issuing Organization Placeholder (e.g., Oracle / SoloLearn)"
+              data-date="Completion Date Placeholder"
+              data-stack="SQL • Relational Databases"
+              data-desc="Replace with your SQL, MySQL, or DBMS fundamentals certificate."
+            >
+              <span class="trigger-text">View Certificate</span>
+              <span class="inline-tag">cert</span>
+            </button>
+          </article>
+
+          <article class="arch-card cert-card reveal">
+            <div class="cert-header">
+              <span class="inline-tag">SAMPLE</span>
+              <span class="mono-small">WORKSHOP</span>
+            </div>
+            <h3>Technical Workshop Participation Certificate</h3>
+            <p class="cert-org">Issuing Organization: [Jain University Kochi / Tech Club]</p>
+            <p class="cert-date">Completion Date: [Month Year Placeholder]</p>
+            <button
+              type="button"
+              class="case-trigger view-cert-btn"
+              data-title="[Sample] Technical Workshop Certificate"
+              data-org="Jain University Kochi / Department Workshop (Placeholder)"
+              data-date="Completion Date Placeholder"
+              data-stack="Hands-On Workshop • Campus Event"
+              data-desc="Replace with certificates earned from campus workshops, seminars, or Git/Linux hands-on sessions."
+            >
+              <span class="trigger-text">View Certificate</span>
+              <span class="inline-tag">cert</span>
+            </button>
+          </article>
+
+          <article class="arch-card cert-card reveal">
+            <div class="cert-header">
+              <span class="inline-tag">SAMPLE</span>
+              <span class="mono-small">ONLINE COURSE</span>
+            </div>
+            <h3>Computer Science Fundamentals Course</h3>
+            <p class="cert-org">Issuing Organization: [e.g., CS50 / NPTEL / Swayam]</p>
+            <p class="cert-date">Completion Date: [Month Year Placeholder]</p>
+            <button
+              type="button"
+              class="case-trigger view-cert-btn"
+              data-title="[Sample] Online Course Completion Certificate"
+              data-org="Issuing Organization Placeholder (e.g., NPTEL / Swayam)"
+              data-date="Completion Date Placeholder"
+              data-stack="CS Fundamentals • MOOC"
+              data-desc="Replace with any recognized MOOC or online course completion certificate you complete during BCA."
+            >
+              <span class="trigger-text">View Certificate</span>
+              <span class="inline-tag">cert</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         H. WORKSHOPS & EXTRACURRICULAR ACTIVITIES (Timeline)
+         ========================================================= -->
+    <section class="section" id="activities" data-stop-label="Activities" data-stop-num="06">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-eyebrow scramble-text" data-scramble="06 // PARTICIPATION">06 // PARTICIPATION</span>
+          <h2 class="display-title section-title" data-rise>Workshops &amp; Activities</h2>
+          <p class="section-lead">
+            A hairline timeline for tracking college workshops, hackathons, tech fests,
+            volunteering, and peer-learning sessions (sample placeholders shown below).
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <span class="mono-date">SEMESTER 1 &bull; SAMPLE PLACEHOLDER</span>
+                <span class="inline-tag">Workshop / Seminar</span>
+              </div>
+              <h3>College Tech Workshops &amp; Technical Seminars</h3>
+              <p>
+                Attending introductory workshops on Git &amp; GitHub, web fundamentals, and industry
+                career seminars organized by the Department of Computer Applications.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <span class="mono-date">SEMESTER 1–2 &bull; SAMPLE PLACEHOLDER</span>
+                <span class="inline-tag">Bootcamp / Hackathon</span>
+              </div>
+              <h3>Coding Bootcamps &amp; Beginner Hackathons</h3>
+              <p>
+                Participating in beginner-friendly coding bootcamps, campus hackathons, and rapid
+                problem-solving team sprints to apply classroom learning under real time limits.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <span class="mono-date">2026–2027 &bull; SAMPLE PLACEHOLDER</span>
+                <span class="inline-tag">Tech Fest &amp; Department</span>
+              </div>
+              <h3>College Tech Fests &amp; Department Activities</h3>
+              <p>
+                Engaging in inter-department IT fests, debugging events, UI design challenges, and
+                technical quiz competitions to build confidence and teamwork.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <span class="mono-date">ONGOING &bull; SAMPLE PLACEHOLDER</span>
+                <span class="inline-tag">Volunteering &amp; Peer Learning</span>
+              </div>
+              <h3>Volunteering &amp; Peer-Learning Sessions</h3>
+              <p>
+                Volunteering for student tech events and joining peer-learning study circles to share
+                notes, debug code together, and help classmates grasp programming concepts.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         I. EDUCATION SECTION (Paper Polarity Timeline)
+         ========================================================= -->
+    <section class="section section-paper" id="education" data-stop-label="Education" data-stop-num="07">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-eyebrow scramble-text" data-scramble="07 // ACADEMIC PATH">07 // ACADEMIC PATH</span>
+          <h2 class="display-title section-title" data-rise>Education</h2>
+          <p class="section-lead">
+            Academic progression toward building a strong foundation in computer applications.
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <span class="mono-date">2026 – 2029 (EXPECTED GRADUATION: 2029)</span>
+                <span class="inline-tag accent">Current Degree</span>
+              </div>
+              <h3>Bachelor of Computer Applications (BCA) — First Year</h3>
+              <p class="edu-place">
+                <strong>Jain University Kochi</strong> &bull; Jain (Deemed-to-be University)
+              </p>
+              <p>
+                Currently in the 1st year, studying Programming in C, Computer Fundamentals,
+                Web Technologies, Mathematics for Computing, and Database Basics while building
+                practical projects and automation workflows.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <span class="mono-date">COMPLETED [YEAR PLACEHOLDER, E.G., 2026]</span>
+                <span class="inline-tag">Previous Qualification</span>
+              </div>
+              <h3>Higher Secondary Education (Class XII / Plus Two)</h3>
+              <p class="edu-place">
+                <strong>[Your Higher Secondary School Name Placeholder]</strong> &bull; [Board: Kerala HSE / CBSE Placeholder]
+              </p>
+              <p>
+                Completed senior secondary studies with a strong interest in computers, logic,
+                and technology, laying the groundwork for pursuing BCA.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         J. CONTACT SECTION
+         ========================================================= -->
+    <section class="section" id="contact" data-stop-label="Contact" data-stop-num="08">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-eyebrow scramble-text" data-scramble="08 // GET IN TOUCH">08 // GET IN TOUCH</span>
+          <h2 class="display-title section-title" data-rise>Contact</h2>
+          <p class="section-lead">
+            Open to connecting with fellow students, builders, and mentors for learning,
+            automation ideas, and beginner software collaborations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="arch-panel contact-info-card reveal">
+            <span class="mono-label">Direct Channels</span>
+            <h3>Reach Out Directly</h3>
+            <p class="muted-copy">
+              Connect on LinkedIn, explore my repositories on GitHub, or send a validated draft below.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="mono-label">Email</span>
+                <a href="mailto:your.email@example.com" class="contact-value">
+                  your.email@example.com <span class="muted-small">(Replace with your email)</span>
+                </a>
+              </li>
+              <li>
+                <span class="mono-label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/muhammedlahan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-value"
+                >
+                  www.linkedin.com/in/muhammedlahan &nearr;
+                </a>
+              </li>
+              <li>
+                <span class="mono-label">GitHub</span>
+                <a
+                  href="https://github.com/lehn787"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-value"
+                >
+                  github.com/lehn787 &nearr;
+                </a>
+              </li>
+              <li>
+                <span class="mono-label">Location</span>
+                <span class="contact-value">Kochi, Kerala, India</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="arch-panel contact-form reveal" id="contactForm" novalidate>
+            <span class="mono-label">Message Composer</span>
+            <h3>Send a Message</h3>
+            <p class="muted-small form-note">
+              Static frontend validation: submitting checks all fields and prepares an email draft via your mail app (no backend server).
+            </p>
+
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" name="name" autocomplete="name" placeholder="Enter your full name" required />
+              <span class="error-text" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Your Email</label>
+              <input type="email" id="contactEmail" name="email" autocomplete="email" placeholder="you@example.com" required />
+              <span class="error-text" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Collaboration / Greeting / Inquiry" required />
+              <span class="error-text" id="subjectError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              <span class="error-text" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="pill-cta pill-full">Validate &amp; Prepare Message &rarr;</button>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        &copy; <span id="currentYear">2026</span> <strong>Muhammed Lahan Kurikkal</strong> &bull;
+        BCA 1st-Year Student, Jain University Kochi.
+      </p>
+      <p class="mono-small">
+        HTML5 &bull; CSS3 &bull; Vanilla JavaScript
+      </p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       BOTTOM TIMELINE SCRUBBER RAIL (Inspired by Reference HUD)
+       ========================================================= -->
+  <nav class="rail" id="sectionRail" aria-label="Portfolio sections">
+    <div class="rail-inner container">
+      <div
+        class="track"
+        id="railTrack"
+        role="slider"
+        tabindex="0"
+        aria-label="Scroll position through portfolio sections"
+        aria-valuemin="0"
+        aria-valuemax="8"
+        aria-valuenow="0"
+      >
+        <div class="track-line" aria-hidden="true"></div>
+        <div class="track-fill" id="railFill" aria-hidden="true"></div>
+        <div class="knob" id="railKnob" aria-hidden="true"></div>
+      </div>
+
+      <ol class="rail-stops" id="railStops">
+        <li><button type="button" class="stop" data-target="#home" data-on="true"><span class="stop-num">00</span><span class="stop-name">Intro</span></button></li>
+        <li><button type="button" class="stop" data-target="#about"><span class="stop-num">01</span><span class="stop-name">About</span></button></li>
+        <li><button type="button" class="stop" data-target="#skills"><span class="stop-num">02</span><span class="stop-name">Skills</span></button></li>
+        <li><button type="button" class="stop" data-target="#achievements"><span class="stop-num">03</span><span class="stop-name">Milestones</span></button></li>
+        <li><button type="button" class="stop" data-target="#projects"><span class="stop-num">04</span><span class="stop-name">Projects</span></button></li>
+        <li><button type="button" class="stop" data-target="#certifications"><span class="stop-num">05</span><span class="stop-name">Certs</span></button></li>
+        <li><button type="button" class="stop" data-target="#activities"><span class="stop-num">06</span><span class="stop-name">Activities</span></button></li>
+        <li><button type="button" class="stop" data-target="#education"><span class="stop-num">07</span><span class="stop-name">Education</span></button></li>
+        <li><button type="button" class="stop" data-target="#contact"><span class="stop-num">08</span><span class="stop-name">Contact</span></button></li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="backToTopBtn"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    &uarr;
+  </button>
+
+  <!-- =========================================================
+       SLIDE-OVER CASE STUDY / PROOF SHEET DRAWER
+       ========================================================= -->
+  <div class="case-drawer" id="previewModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="case-shade" id="caseShade"></div>
+    <div class="case-sheet">
+      <div class="case-bar">
+        <span class="inline-tag accent" id="modalBadge">Case Sheet</span>
+        <button type="button" class="case-close" id="modalCloseBtn" aria-label="Close drawer">Close &times;</button>
+      </div>
+
+      <div class="case-scroll">
+        <h2 class="display-title case-title" id="modalTitle">Preview Title</h2>
+
+        <dl class="case-facts" id="modalFacts">
+          <div>
+            <dt>Context</dt>
+            <dd id="modalOrg">—</dd>
+          </div>
+          <div>
+            <dt>Timeline</dt>
+            <dd id="modalDate">—</dd>
+          </div>
+          <div>
+            <dt>Stack / Focus</dt>
+            <dd id="modalStack">—</dd>
+          </div>
+        </dl>
+
+        <div class="case-stage" id="modalVisualBox">
+          <img
+            id="modalPreviewImg"
+            src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 320'%3E%3Crect width='600' height='320' fill='%230c0c0d'/%3E%3Crect x='24' y='24' width='552' height='272' rx='8' fill='none' stroke='%23ff730f' stroke-width='2.5' stroke-dasharray='8 6'/%3E%3Ctext x='300' y='146' text-anchor='middle' fill='%23ece9e3' font-family='sans-serif' font-size='22' font-weight='bold'%3EPlaceholder Preview%3C/text%3E%3Ctext x='300' y='180' text-anchor='middle' fill='%23ece9e3' opacity='0.65' font-family='monospace' font-size='14'%3EReplace with your genuine document or screenshot%3C/text%3E%3C/svg%3E"
+            alt="Document or project preview placeholder"
+          />
+        </div>
+
+        <div class="case-story">
+          <p id="modalDescription"></p>
+        </div>
+
+        <div class="case-foot" id="modalFooter">
+          <button type="button" class="pill-cta pill-sm" id="modalDoneBtn">Close Sheet</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Vanilla JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
